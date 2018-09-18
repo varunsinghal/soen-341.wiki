@@ -1,7 +1,8 @@
 ### Group Name
 Empower
+
 ### Abstract
-What is it all about?
+A software web application designed to allow parents to communicate with teachers and vice versa. The main purpose of the software is to help parents to keep informed about their children academic progress, schools events, volunteering opportunities. Basically, the application have a login page to two different dashboards (parents and teachers). The parent dashboard allows parents to navigate through their children information such as messages from teachers, academic progress. It also allow them to create messages for the child’s teachers. The teacher dashboard allows teachers to see a list of all the students and add/modify students' information and communicate with students' parents.
 
 ***
 ### Further Information
