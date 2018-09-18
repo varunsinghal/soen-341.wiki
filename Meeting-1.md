@@ -2,7 +2,7 @@ Date: 09/14/2018
 
 Agenda: To formerly meet and discuss the technology stack for the project.
 
-Attendees: Kishore Tare, Ofreish, Dory Nakad, Ernest, Varun Singhal
+Attendees: Kishor Tare, Ofreish, Dory Nakad, Ernest, Varun Singhal
 
 Notes:
 * Programming language: Java
