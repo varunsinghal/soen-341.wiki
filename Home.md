@@ -21,3 +21,9 @@ See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meeti
 * Ofriesh
 * Varun
 
+### Technology Stack
+Programming language: Java
+Web framework: Spring Boot MVC
+Database: Will be decided in next meeting, currently going forward with Java based ORM - hibernate
+Front-end technology: HTML, CSS, JavaScript
+
