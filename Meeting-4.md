@@ -1,10 +1,21 @@
-**Date**: 26/9/2018 5:00pm
+# Meeting 4
+
+**Date**: 26/9/2018 ; 
+
+**Start time** - 5:00pm
+
+**End time** - 7:00 PM
 
 **Agenda**: Setting page order and discussing mainly about parent profile.
 
-**Attendees**: Kishor Tare, Ofreish, Dory Nakad, Ernest, Varun Singhal.
+### Attendees: 
+* Kishor Tare 
+* Ofreish 
+* Dory Nakad 
+* Ernest 
+* Varun Singhal
 
-**Notes**:
+**Meeting Notes**:
 
 * Delivery of the first login page.
 
