@@ -14,3 +14,8 @@ Agenda: UI design discussion.
 * Dory Nakad 
 * Ernest 
 * Varun Singhal
+
+Meeting objective:
+
+
+Meeting notes:
