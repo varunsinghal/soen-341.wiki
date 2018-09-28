@@ -1,3 +1,8 @@
 Notes from the meetings.
+### Sprint 1
 * 14-09-2018 - [Meeting 1](https://github.com/varunsinghal/soen-341/wiki/Meeting-1)
-* 18-09-2018 - [Meeting 2](https://github.com/varunsinghal/soen-341/wiki/Meeting-2).
+* 18-09-2018 - [Meeting 2](https://github.com/varunsinghal/soen-341/wiki/Meeting-2)
+### Sprint 2
+* 22-09-2018 - [Meeting 3](https://github.com/varunsinghal/soen-341/wiki/Meeting-3)
+* 26-09-2018 - [Meeting 4](https://github.com/varunsinghal/soen-341/wiki/Meeting-4)
+* 28-09-2018 - [Meeting 5](https://github.com/varunsinghal/soen-341/wiki/Meeting-5)
