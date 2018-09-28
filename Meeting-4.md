@@ -1,6 +1,6 @@
 # Meeting 4
 
-**Date**: 26/9/2018 ; 
+**Date**: 26/9/2018 
 
 **Start time** - 5:00pm
 
