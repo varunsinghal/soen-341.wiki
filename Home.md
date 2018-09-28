@@ -25,6 +25,9 @@ A software web application designed to allow parents to communicate with teacher
 * [Ofreish](https://github.com/ofreish)
 * [Varun](https://github.com/varunsinghal)
 ***
+### Roadmap
+![Roadmap](https://github.com/varunsinghal/soen-341/raw/master/docs/roadmap/react-developer-roadmap.jpg)
+***
 ### Further Information
 See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
 ***
