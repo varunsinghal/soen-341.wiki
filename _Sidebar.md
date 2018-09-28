@@ -1,4 +1,5 @@
 * [Home](https://github.com/varunsinghal/soen-341/wiki)
+* [Technology Stack](https://github.com/varunsinghal/soen-341/wiki#technology-stack)
 * [Coding Standards](https://github.com/varunsinghal/soen-341/wiki/Coding-Standards)
 * [Team Meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
   * Sprint 1
