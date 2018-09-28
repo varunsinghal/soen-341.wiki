@@ -22,10 +22,10 @@ See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meeti
 
 ***
 ### Team members
-* Dory
-* Ernest
-* Kishor
-* Ofreish
-* Varun
+* [Dory](https://github.com/admiralponce)
+* [Ernest](https://github.com/Mernest)
+* [Kishor](https://github.com/kishortare)
+* [Ofreish](https://github.com/ofreish)
+* [Varun](https://github.com/varunsinghal)
 
 
