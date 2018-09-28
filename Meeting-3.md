@@ -1,10 +1,22 @@
-**Date**: 22/9/2018  4:15pm
+# Meeting 3
+
+**Date**: 22/9/2018  
+
+**Start time** - 4:15 PM
+
+**End time** - 6 PM
 
 **Agenda**: UI design discussion.
 
-**Attendees**: Kishor Tare, Ofreish, Dory Nakad, Ernest, Varun Singhal.
+### Attendees: 
+* Kishor Tare 
+* Ofreish 
+* Dory Nakad 
+* Ernest 
+* Varun Singhal
 
-**Notes**:
+
+**Meeting Notes**:
 
 * UI design discussion:
 Login page discussed and the design was drawn for the front-end programmers to start coding.
