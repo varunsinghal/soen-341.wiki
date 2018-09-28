@@ -17,9 +17,6 @@ A software web application designed to allow parents to communicate with teacher
 * Database: TBD
 * Front-end technology: HTML, CSS, JavaScript
 
-### Further Information
-See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
-
 ***
 ### Team members
 * [Dory](https://github.com/admiralponce)
@@ -27,5 +24,8 @@ See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meeti
 * [Kishor](https://github.com/kishortare)
 * [Ofreish](https://github.com/ofreish)
 * [Varun](https://github.com/varunsinghal)
-
+***
+### Further Information
+See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
+***
 
