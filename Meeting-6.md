@@ -10,12 +10,17 @@ Agenda: Toolbar refining, Basic setup for spring framework, Teacher posting layo
 
 ### Attendees:
 Kishor Tare
+
 Ofreish
+
 Dory Nakad
+
 Ernest
+
 Varun Singhal
 
-Meeting Notes:
+
+### Meeting Notes:
 
 Refining of the toolbar using Bootstrap along with HTML and CSS.
 
@@ -23,7 +28,7 @@ Installed Spring Framework and created classes for parent, teacher and student a
 
 Started with an initial design of the announcement posting from the teacher's side (contains text posting and attachment) 
 
-Suggestion for next meeting:
+### Suggestion for next meeting:
 
 Finalize design of teacher homepage mainly for announcement posting.
 
