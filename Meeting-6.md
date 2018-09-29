@@ -1,3 +1,5 @@
+# Meeting 6
+
 Date: 29/9/2018
 
 Start time - 10:30am
@@ -6,7 +8,7 @@ End time - 7:00 PM
 
 Agenda: Toolbar refining, Basic setup for spring framework, Teacher posting layout
 
-Attendees:
+### Attendees:
 Kishor Tare
 Ofreish
 Dory Nakad
