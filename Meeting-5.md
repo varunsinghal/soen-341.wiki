@@ -4,7 +4,7 @@ Date: 28/9/2018
 
 Start time - 3:00 PM
 
-End time - 
+End time - 5:00 PM
 
 Agenda: UI design discussion.
 
@@ -16,6 +16,8 @@ Agenda: UI design discussion.
 * Varun Singhal
 
 Meeting objective:
-
+* Discussed road map layout 
+* Adjusted our road map as per clients requirement. 
+* 
 
 Meeting notes:
