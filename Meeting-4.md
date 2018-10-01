@@ -6,7 +6,7 @@
 
 **End time** - 7:00 PM
 
-**Agenda**: Discussion about the behavior of the login page and authentication mechanism via spring-security.
+**Agenda**: To discuss about the behavior of the login page and authentication mechanism via spring-security.
 
 ### Attendees: 
 * Kishor Tare 
