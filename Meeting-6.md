@@ -21,15 +21,15 @@ Varun Singhal
 
 
 ### Meeting Notes:
-
-Refining of the toolbar using Bootstrap along with HTML and CSS.
-
-Installed Spring Framework and created classes for parent, teacher and student and established the relationship among these classes.
-
-Started with an initial design of the announcement posting from the teacher's side (contains text posting and attachment) 
-
+* Back-end discussion
+  * Installed Spring MVC, Spring data and spring security.
+  * Targetted to complete authentication code by 30th Sept.
+  * 
+* UI design
+  * Started with an initial design of the announcement posting from the teacher's side (contains text posting and photo attachment).
+  * Discussed pros and cons of Bootstrap HTML framework.
+  * Finalized design of teacher homepage mainly for announcement posting.
 ### Suggestion for next meeting:
-
-Finalize design of teacher homepage mainly for announcement posting.
-
-Start with login authentication.
+* Migration of HTML code to Bootstrap framework - effort estimation.
+* Review login functionality.
+* Discussion of the database schema to store announcements, comments, author and time stamp.
