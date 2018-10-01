@@ -34,5 +34,5 @@
 **Suggestion for next meeting:**
 
 * Improving the toolbar.
-* Come up with the database to store the courses, parents and teachers.
+* Come up with the database schema to store the courses, parents and teachers.
 
