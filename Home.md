@@ -12,7 +12,7 @@ A software web application designed to allow parents to communicate with teacher
 ***
 
 ### Technology Stack
-* Programming language: Java
+* Programming language: Java 8
 * Web framework: Spring Boot MVC
 * Database: H2 (Embedded support) via Spring Data (Hibernate)
 * Authentication & authorization: Spring security
