@@ -23,10 +23,10 @@ Varun Singhal
 ### Meeting Notes:
 * Home Page UI
   * News Feed UI Updated, it now is centralized and simpler
-  * 
+  
 * Navigation bar
   * Now is black with white texting and divided with clickable directed icons.
-  *
+  
 
 ### Suggestion for next meeting:
 * Discussing Sprint 3 and our next steps.
