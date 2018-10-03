@@ -22,10 +22,13 @@ Varun Singhal
 
 ### Meeting Notes:
 * Home Page UI
-  * News Feed UI Updated, it now is centralized and simpler
+  * News Feed UI Updated, it is now centralized and simpler.
   
 * Navigation bar
   * Now is black with white texting and divided with clickable directed icons.
+* Feed story
+  * Revised the design of parent and teacher feed story page. Integrated it with the back-end model attributes.
+
   
 
 ### Suggestion for next meeting:
