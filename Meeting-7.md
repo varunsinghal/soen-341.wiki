@@ -14,7 +14,7 @@ Ernest
 Varun Singhal
 Meeting Notes:
 
-Overall application behavior:
+**Overall application behavior:**
 
 Implemented parent home page to show feeds by teacher and add comment. 
 
