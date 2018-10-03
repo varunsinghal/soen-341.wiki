@@ -1,28 +1,38 @@
-**Date:03/10/2018**
+# Meeting 6
 
-**Start time - 10:15 AM**
+Date:03/10/2018
 
-**End time - 12:00 PM**
+Start time - 10:15am
 
-**Agenda**: To implement/debug/make final changes to sprint 2.
+End time - 12:00 PM
 
-**Attendees:**
+Agenda:  To implement/debug/make final changes to sprint 2.
+
+### Attendees:
 Kishor Tare
+
 Ofreish
+
 Dory Nakad
+
 Ernest
+
 Varun Singhal
-Meeting Notes:
-
-**Overall application behavior:**
-
-Implemented parent home page to show feeds by teacher and add comment. 
-
-The UI of the news feed became simpler and nicer to look at.
-
-The navigation bar became minimalistic and was divided into icons linked to the right webpage.
 
 
-**Suggestion for next meeting:**
+### Meeting Notes:
+* Home Page UI
+  * News Feed UI Updated, it now is centralized and simpler
+  * 
+* Navigation bar
+  * Now is black with white texting and divided with clickable directed icons.
+  *
 
-Discussing Sprint 3 and our next steps.
+### Suggestion for next meeting:
+* Discussing Sprint 3 and our next steps.
+
+
+****
+
+
+
