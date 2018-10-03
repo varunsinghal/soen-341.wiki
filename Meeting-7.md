@@ -17,7 +17,9 @@ Meeting Notes:
 Overall application behavior:
 
 Implemented parent home page to show feeds by teacher and add comment. 
+
 The UI of the news feed became simpler and nicer to look at.
+
 The navigation bar became minimalistic and was divided into icons linked to the right webpage.
 
 
