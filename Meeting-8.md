@@ -1,8 +1,8 @@
-**Date**: 04/10/2018
+**Date**: 05/10/2018
 
-**Start time** - 8:15 am
+**Start time** - 8:15 pm
 
-**End time** - 08:45 am
+**End time** - 08:45 pm
 
 **Agenda**: To discuss the drawbacks in Sprint 2.
 
