@@ -11,3 +11,4 @@ Notes from the meetings.
 ### Sprint 3
 * 05-10-2018 - [Meeting 8](https://github.com/varunsinghal/soen-341/wiki/Meeting-8)
 * 06-10-2018 - [Meeting 9](https://github.com/varunsinghal/soen-341/wiki/Meeting-9)
+* 06-10-2018 - [Meeting 10](https://github.com/varunsinghal/soen-341/wiki/Meeting-10)
