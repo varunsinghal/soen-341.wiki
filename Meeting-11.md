@@ -2,7 +2,7 @@
 
 **Start time** - 09:15 am
 
-**End time** - 08:50 am
+**End time** - 09:50 am
 
 **Agenda**: To discuss refactoring for sprint 2 code.
 
