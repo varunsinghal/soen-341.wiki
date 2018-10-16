@@ -4,7 +4,7 @@
 
 **End time** - 08:45 am
 
-**Agenda**: 
+**Agenda**: Discuss on User Profile page
 
 **Attendees**:
 * Kishor Tare
