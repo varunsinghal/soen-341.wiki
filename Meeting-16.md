@@ -1,18 +1,19 @@
-Date: 12/10/2018
+**Date**: 12/10/2018
 
-Start time - 08:15 am
+**Start time** - 08:15 am
 
-End time - 08:45 am
+**End time** - 08:45 am
 
-Agenda:
+**Agenda**: 
 
-Attendees:
+**Attendees**:
+* Kishor Tare
+* Ofreish
+* Dory Nakad
+* Ernest
+* Varun Singhal
 
-Kishor Tare
-Ofreish
-Dory Nakad
-Ernest
-Varun Singhal
-Meeting Notes:
+**Meeting Notes**:
 
-Suggestion for next meeting:
+
+**Suggestion for next meeting**:
