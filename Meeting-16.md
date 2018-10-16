@@ -4,7 +4,7 @@
 
 **End time** - 08:45 am
 
-**Agenda**: 
+**Agenda**: Refactoring of code for merging teacher and parent page.
 
 **Attendees**:
 * Kishor Tare
@@ -14,6 +14,9 @@
 * Varun Singhal
 
 **Meeting Notes**:
+* Merged feed story page of parents and teacher.
+* Revamped home page UI and navigation bar.
 
 
 **Suggestion for next meeting**:
+* Enhancement of parent and teacher dashboard.
