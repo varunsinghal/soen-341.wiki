@@ -4,7 +4,7 @@
 
 **End time** - 07:30 pm
 
-**Agenda**: Discuss enhancement and big fixing related to news feed story.
+**Agenda**: Quick update of messaging UI and back-end approach for conversations.
 
 **Attendees**:
 * Kishor Tare
@@ -14,10 +14,11 @@
 * Varun Singhal
 
 **Meeting Notes**:
-* Allowing parent to make a post on feed story page.
-* For both parent and teacher, feed story displayed in reverse order.
+* Discussed about the 3 screens involved in messaging platform.
+  * Compose message - to create new messages
+  * chat screen - to chat with users
+  * Conversation - to view the conversation taken so far with other users.
 
 
 **Suggestion for next meeting**:
-* Prepare user story for messaging.
-* Breakdown user stories in tasks.
+* Manage permission set for messaging platform.
