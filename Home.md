@@ -31,7 +31,7 @@ A software web application designed to allow parents to communicate with teacher
 ![Roadmap](https://github.com/varunsinghal/soen-341/raw/master/docs/roadmap/react-developer-roadmap.jpg)
 ***
 ### Burn down Charts
-![Roadmap](https://github.com/varunsinghal/soen-341/raw/master/docs/roadmap/react-developer-roadmap.jpg)
+![Burn down Charts](https://github.com/varunsinghal/soen-341/raw/master/docs/roadmap/Sprint2_Burndown chart.png)
 
 ***
 
