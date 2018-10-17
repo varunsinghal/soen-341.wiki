@@ -1,4 +1,4 @@
-**Date**: 10/10/2018
+**Date**: 16/10/2018
 
 **Start time** - 11:40 am
 
@@ -16,6 +16,8 @@
 **Meeting Notes**:
 
 - Discussed about which user profile fields are editable.
-- Started working on user profile front-end.
 - Made some changes in navigation bar (e.g. Icon color, adding message icon etc.)
+
+**Suggestions for next meeting**:
+* Discuss about features to be delivered in sprint 4.
 
