@@ -4,7 +4,7 @@
 
 **End time** - 08:45 am
 
-**Agenda**: Refactoring of code for merging teacher and parent page.
+**Agenda**: Revamp UI for homepage and closed the enhancement issues
 
 **Attendees**:
 * Kishor Tare
@@ -14,9 +14,9 @@
 * Varun Singhal
 
 **Meeting Notes**:
-* Merged feed story page of parents and teacher.
-* Revamped home page UI and navigation bar.
+* Discussed about the revamp of UI, assigned tasks to ourselves.
+* closed the enhancements which were suggested in Sprint 2.
 
 
 **Suggestion for next meeting**:
-* Enhancement of parent and teacher dashboard.
+* Quick update of messaging UI and back-end approach for conversations.
