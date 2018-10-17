@@ -22,3 +22,4 @@
 
 **Suggestion for next meeting**:
 * Manage permission set for messaging platform.
+* Back-end approach to handle conversations.
