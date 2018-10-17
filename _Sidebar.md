@@ -23,4 +23,4 @@
     * [Meeting 16](https://github.com/varunsinghal/soen-341/wiki/Meeting-16)
     * [Meeting 17](https://github.com/varunsinghal/soen-341/wiki/Meeting-17)
     * [Meeting 18](https://github.com/varunsinghal/soen-341/wiki/Meeting-18)
- 
+    * [Meeting 19](https://github.com/varunsinghal/soen-341/wiki/Meeting-19)
