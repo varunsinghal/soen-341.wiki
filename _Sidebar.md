@@ -1,5 +1,6 @@
 * [Home](https://github.com/varunsinghal/soen-341/wiki)
 * [Technology Stack](https://github.com/varunsinghal/soen-341/wiki#technology-stack)
+* [Burndown charts](https://github.com/varunsinghal/soen-341/wiki/Burndown-charts)
 * [Development best practices](https://github.com/varunsinghal/soen-341/wiki/Development-Best-Practices)
 * [Team Meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
   * Sprint 1
