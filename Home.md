@@ -32,8 +32,9 @@ A software web application designed to allow parents to communicate with teacher
 ***
 
 ### Further Information
-See the [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
-See the [Burndown charts](https://github.com/varunsinghal/soen-341/wiki/Burndown-charts)
+See the 
+* [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
+* [Burndown charts](https://github.com/varunsinghal/soen-341/wiki/Burndown-charts)
 
 ***
 
