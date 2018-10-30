@@ -18,7 +18,9 @@
 **Meeting Notes**:
 * Writing down user story: search in detail.
 * As a user, I should be able to search for other user profiles and visit their profile.
+* Display a result page for the search performed with all the names matching the search criteria.
 * Creating and implementing task User can accept or decline the friendship request.
+* Implement search in repository layer on partial full names.
 
 **Suggestions for next meeting**:
 * Discussion on tasks related to completion of user story: friends and search.
