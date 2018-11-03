@@ -13,7 +13,7 @@
 * Ofreish 
 * Dory Nakad 
 * Ernest 
-* Varun Singhal
+* Varun Singhal [Scrum master]
 
 **Meeting Notes**:
 * Added friend service in controller, and model object to check friends.
