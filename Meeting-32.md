@@ -13,7 +13,7 @@
 * Ofreish 
 * Dory Nakad 
 * Ernest 
-* Varun Singhal
+* Varun Singhal [Scrum master]
 
 **Meeting Notes**:
 * Refactor :: move the addPost and addComment methods from User controller to wall controller in the back-end.
