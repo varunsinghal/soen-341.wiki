@@ -13,7 +13,7 @@
 * Ofreish 
 * Dory Nakad 
 * Ernest 
-* Varun Singhal
+* Varun Singhal [Scrum master]
 
 **Meeting Notes**:
 * Discussed the concept of wall and added the concept of wall post belongs to owner.
