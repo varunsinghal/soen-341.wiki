@@ -1,5 +1,10 @@
-## Sprint 4
+### Sprint 4
 
-- We are looking forward to implement the business logic for adding friends, send friend request and accept friend request.
+- We are looking forward to implementing the business logic for adding friends, send the friend request and accept it.
 - We have few high level permission control discussions where user can control the visibility of different attributes of their profile.
 - We will take up the enhancements which will be discussed in the feedback session with the client.
+
+### Sprint 5
+- Reusing the post functionality from the wall into groups, so group members can post content.
+- Submenu bar: Maintain the consistency in the position of the submenu bar throughout the application.
+- Architecture diagram of the EmPower system.
