@@ -1,4 +1,4 @@
-## Expectations for Sprint 4
+## Sprint 4
 
 - We are looking forward to implement the business logic for adding friends, send friend request and accept friend request.
 - We have few high level permission control discussions where user can control the visibility of different attributes of their profile.
