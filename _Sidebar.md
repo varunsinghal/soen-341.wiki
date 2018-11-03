@@ -2,6 +2,7 @@
 * [Technology Stack](https://github.com/varunsinghal/soen-341/wiki#technology-stack)
 * [Burndown charts](https://github.com/varunsinghal/soen-341/wiki/Burndown-charts)
 * [Development best practices](https://github.com/varunsinghal/soen-341/wiki/Development-Best-Practices)
+* [Expectation from Sprint](https://github.com/varunsinghal/soen-341/wiki/Expectations-from-next-Sprint)
 * [Team Meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
   * Sprint 1
     * [Meeting 1](https://github.com/varunsinghal/soen-341/wiki/Meeting-1)
