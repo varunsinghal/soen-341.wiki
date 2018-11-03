@@ -12,8 +12,8 @@
 * Kishor Tare 
 * Ofreish 
 * Dory Nakad 
-* Ernest 
-* Varun Singhal
+* Ernest  
+* Varun Singhal [Scrum master]
 
 **Meeting Notes**:
 * Implement search in repository layer on partial full names.
