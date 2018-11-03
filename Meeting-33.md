@@ -13,7 +13,7 @@
 * Ofreish 
 * Dory Nakad 
 * Ernest 
-* Varun Singhal
+* Varun Singhal [Scrum master]
 
 **Meeting Notes**:
 * Creation of signup page for new user to register.
