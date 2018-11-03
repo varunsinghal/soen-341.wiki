@@ -14,7 +14,7 @@
 * Ofreish 
 * Dory Nakad 
 * Ernest 
-* Varun Singhal
+* Varun Singhal [Scrum master]
 
 **Meeting Notes**:
 * Unit test cases for index, user, message controllers have been implemented.
