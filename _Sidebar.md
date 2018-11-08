@@ -42,3 +42,5 @@
     * [Meeting 32](https://github.com/varunsinghal/soen-341/wiki/Meeting-32)
     * [Meeting 33](https://github.com/varunsinghal/soen-341/wiki/Meeting-33)
   * Sprint 5
+    * [Meeting 34](https://github.com/varunsinghal/soen-341/wiki/Meeting-34)
+    * [Meeting 35](https://github.com/varunsinghal/soen-341/wiki/Meeting-35)
