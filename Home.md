@@ -36,6 +36,7 @@ See the
 * [Team meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
 * [Burndown charts](https://github.com/varunsinghal/soen-341/wiki/Burndown-charts)
 * [Database schema](https://github.com/varunsinghal/soen-341/wiki/Database-schema)
+* [Architecture](https://github.com/varunsinghal/soen-341/wiki/Architecture)
 
 ***
 
