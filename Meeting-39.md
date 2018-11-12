@@ -6,7 +6,7 @@
 
 **End time** - 12:00 PM
 
-**Agenda**: Discussion of sprint 5 requirements.
+**Agenda**: Discussion of universal search feature.
 
 ### Attendees: 
 * Kishor Tare
