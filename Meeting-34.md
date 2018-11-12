@@ -2,7 +2,7 @@
 
 **Date**: 02/11/2018
 
-**Start time** - 01:30 pM
+**Start time** - 01:30 PM
 
 **End time** - 02:00 PM
 
