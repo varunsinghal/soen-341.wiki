@@ -1,4 +1,4 @@
-# Meeting 33
+# Meeting 34
 
 **Date**: 02/11/2018
 
@@ -15,6 +15,10 @@
 * Varun Singhal [Scrum master]
 
 **Meeting Notes**:
-- Discussed about how to implement post and comment notification feature.
-- Reusing the the post module from feed story to group.
+* Discussed about how to implement post and comment notification feature.
+* Reusing the the post module from feed story to group.
+
+**Suggestions for next meeting**:
+* Session refresh for auto-update feature. So user does not need to to refresh manually.
+* Notifications for messages, wall posts etc.
 
