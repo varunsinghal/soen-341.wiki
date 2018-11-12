@@ -1,15 +1,24 @@
 # Meeting 39
 
-**Date**: 02/11/2018
+**Date**: 07/11/2018
 
-**Start time** - 01:30 pM
+**Start time** - 11:30 AM
 
-**End time** - 02:00 PM
+**End time** - 12:00 PM
 
 **Agenda**: Discussion of sprint 5 requirements.
+
 ### Attendees: 
 * Kishor Tare
 * Ofreish 
 * Dory Nakad 
 * Ernest 
 * Varun Singhal [Scrum master]
+
+**Meeting Notes**:
+* Added universal search to display groups along with users which match with the name.
+* Added test case suit for the universal search requirement.
+
+**Suggestions for next meeting**:
+* Entity Relationship Diagram (ERD) of EmPower system. This will help us to understand the relationship between data and tables.
+* Refactoring of the code.
