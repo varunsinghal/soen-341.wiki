@@ -51,3 +51,6 @@
     * [Meeting 38](https://github.com/varunsinghal/soen-341/wiki/Meeting-38)
     * [Meeting 39](https://github.com/varunsinghal/soen-341/wiki/Meeting-39)
     * [Meeting 40](https://github.com/varunsinghal/soen-341/wiki/Meeting-40)
+    * [Meeting 41](https://github.com/varunsinghal/soen-341/wiki/Meeting-41)
+    * [Meeting 42](https://github.com/varunsinghal/soen-341/wiki/Meeting-42)
+    * [Meeting 43](https://github.com/varunsinghal/soen-341/wiki/Meeting-43)
