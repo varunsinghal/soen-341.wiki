@@ -21,5 +21,5 @@
 * The different ways user can access the group. (Search, quick link)
 
 **Suggestions for next meeting**:
-*  
-*
+* ER diagram
+* Javadoc comments in entity files.
