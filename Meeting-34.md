@@ -16,7 +16,7 @@
 
 **Meeting Notes**:
 * Discussed about how to implement post and comment notification feature.
-* Reusing the the post module from feed story to group.
+* Reusing the post module from feed story to group.
 
 **Suggestions for next meeting**:
 * Session refresh for auto-update feature. So user does not need to to refresh manually.
