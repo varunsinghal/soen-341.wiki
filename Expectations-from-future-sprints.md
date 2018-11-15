@@ -8,3 +8,11 @@
 - Reusing the post functionality from the wall into groups, so group members can post content.
 - Submenu bar: Maintain the consistency in the position of the submenu bar throughout the application.
 - Architecture diagram of the EmPower system.
+
+### Sprint 6
+- Refactoring 
+  - the test cases to align with current development standards.
+  - controller for smooth navigation between profile and wall (since there is a repetition of sub menu, since they are part of different controllers)
+- Remove unused tables
+- Make coding standards more elaborative for future maintenance purposes.
+- 
