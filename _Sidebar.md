@@ -4,7 +4,7 @@
 * [Database Schema](https://github.com/varunsinghal/soen-341/wiki/Database-schema)
 * [Architecture](https://github.com/varunsinghal/soen-341/wiki/Architecture)
 * [Development best practices](https://github.com/varunsinghal/soen-341/wiki/Development-Best-Practices)
-* [Expectation from Sprint](https://github.com/varunsinghal/soen-341/wiki/Expectations-from-next-Sprint)
+* [Expectation from future sprint](https://github.com/varunsinghal/soen-341/wiki/Expectations-from-future-sprints)
 * [Team Meetings](https://github.com/varunsinghal/soen-341/wiki/Team-meetings)
   * Sprint 1
     * [Meeting 1](https://github.com/varunsinghal/soen-341/wiki/Meeting-1)
