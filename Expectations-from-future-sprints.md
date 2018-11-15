@@ -15,4 +15,5 @@
   - controller for smooth navigation between profile and wall (since there is a repetition of sub menu, since they are part of different controllers)
 - Remove unused tables
 - Make coding standards more elaborative for future maintenance purposes.
-- 
+- Focus on optimization of the repository calls to reduce database overhead.
+- Work on software metrics
