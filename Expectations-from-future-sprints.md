@@ -17,3 +17,4 @@
 - Make coding standards more elaborative for future maintenance purposes.
 - Focus on optimization of the repository calls to reduce database overhead.
 - Work on software metrics
+- UI enhancement for messaging
