@@ -1,9 +1,10 @@
 ### Welcome to the SOEN-341 Wiki !
 
 ***
-
 ### Group Name
-Empower
+Empower 
+
+##### Try it out at [https://soen-341.herokuapp.com](https://soen-341.herokuapp.com/)
 
 ***
 
