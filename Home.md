@@ -17,7 +17,9 @@ A software web application designed to allow parents to communicate with teacher
 * Authentication & authorization: Spring security
 * Front-end technology: HTML, CSS, JavaScript
 * Front-end framework: Bootstrap
-
+***
+### Demo
+[https://soen-341.herokuapp.com](https://soen-341.herokuapp.com/)
 ***
 ### Team members
 * [Dory](https://github.com/admiralponce)
@@ -26,10 +28,6 @@ A software web application designed to allow parents to communicate with teacher
 * [Ofreish](https://github.com/ofreish)
 * [Varun](https://github.com/varunsinghal)
 ***
-### Demo
-[https://soen-341.herokuapp.com](https://soen-341.herokuapp.com/)
-***
-
 ### Roadmap
 ![Roadmap](https://github.com/varunsinghal/soen-341/raw/master/docs/roadmap/react-developer-roadmap.jpg)
 ***
