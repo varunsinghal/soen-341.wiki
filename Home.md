@@ -20,6 +20,8 @@ A software web application designed to allow parents to communicate with teacher
 ***
 ### Demo
 [https://soen-341.herokuapp.com](https://soen-341.herokuapp.com/)
+This link is only for demo purpose, all the records/accounts created using the above link will persist in system for half an hour only.
+
 ***
 ### Team members
 * [Dory](https://github.com/admiralponce)
