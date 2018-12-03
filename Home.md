@@ -4,8 +4,6 @@
 ### Group Name
 Empower 
 
-##### [https://soen-341.herokuapp.com](https://soen-341.herokuapp.com/)
-
 ***
 
 A software web application designed to allow parents to communicate with teachers and vice versa. The main purpose of the software is to help parents to keep informed about their children academic progress, schools events, volunteering opportunities. Basically, the application have a login page to two different dashboards (parents and teachers). The parent dashboard allows parents to navigate through their children information such as messages from teachers, academic progress. It also allow them to create messages for the child’s teachers. The teacher dashboard allows teachers to see a list of all the students and add/modify students' information and communicate with students' parents.
@@ -28,6 +26,10 @@ A software web application designed to allow parents to communicate with teacher
 * [Ofreish](https://github.com/ofreish)
 * [Varun](https://github.com/varunsinghal)
 ***
+### Demo
+[https://soen-341.herokuapp.com](https://soen-341.herokuapp.com/)
+***
+
 ### Roadmap
 ![Roadmap](https://github.com/varunsinghal/soen-341/raw/master/docs/roadmap/react-developer-roadmap.jpg)
 ***
